@@ -1,0 +1,22 @@
+{
+  "KPlugin": {
+    "Id": "com.aleffeco.marknotewidget",
+    "Name": "Marknote Notes",
+    "Name[es]": "Notas de Marknote",
+    "Description": "Check off tasks and edit your Marknote notes right from the desktop",
+    "Description[es]": "Marca pendientes y edita tus notas de Marknote desde el escritorio",
+    "Icon": "org.kde.marknote",
+    "Version": "1.0.0",
+    "License": "MIT",
+    "Category": "Utilities",
+    "Website": "https://github.com/aleff-eco/marknote-widget",
+    "BugReportUrl": "https://github.com/aleff-eco/marknote-widget/issues",
+    "Authors": [
+      {
+        "Name": "Aleff Espinosa Cordova"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,227 @@
+# Spanish translation of Marknote Notes.
+# Copyright (C) 2026 Aleff Espinosa Cordova
+# This file is distributed under the same license as the plasma_applet_com.aleffeco.marknotewidget package.
+# Aleff Espinosa Cordova, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_com.aleffeco.marknotewidget\n"
+"Report-Msgid-Bugs-To: https://github.com/aleff-eco/marknote-widget/issues\n"
+"POT-Creation-Date: 2026-12-11 11:39-0600\n"
+"PO-Revision-Date: 2026-12-11 11:00-0600\n"
+"Last-Translator: Aleff Espinosa Cordova\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: package/contents/config/config.qml:6
+msgid "General"
+msgstr "General"
+
+#: package/contents/ui/Block.qml:167
+msgid "Remove"
+msgstr "Quitar"
+
+#: package/contents/ui/configGeneral.qml:18
+msgid "System theme"
+msgstr "Tema del sistema"
+
+#: package/contents/ui/configGeneral.qml:19
+msgid "Yellow"
+msgstr "Amarillo"
+
+#: package/contents/ui/configGeneral.qml:20
+msgid "Green"
+msgstr "Verde"
+
+#: package/contents/ui/configGeneral.qml:21
+msgid "Blue"
+msgstr "Azul"
+
+#: package/contents/ui/configGeneral.qml:22
+msgid "Pink"
+msgstr "Rosa"
+
+#: package/contents/ui/configGeneral.qml:23
+msgid "Lilac"
+msgstr "Lila"
+
+#: package/contents/ui/configGeneral.qml:24
+msgid "Graphite"
+msgstr "Grafito"
+
+#: package/contents/ui/configGeneral.qml:29
+msgid "Choose your Marknote notes folder"
+msgstr "Elige tu carpeta de notas de Marknote"
+
+#: package/contents/ui/configGeneral.qml:36
+msgid "Notes folder:"
+msgstr "Carpeta de notas:"
+
+#: package/contents/ui/configGeneral.qml:44
+msgid "Same as Marknote"
+msgstr "La misma que Marknote"
+
+#: package/contents/ui/configGeneral.qml:50
+msgid "Choose…"
+msgstr "Elegir…"
+
+#: package/contents/ui/configGeneral.qml:58
+msgid "Leave it empty to use the folder configured in Marknote."
+msgstr "Déjalo vacío para usar la carpeta configurada en Marknote."
+
+#: package/contents/ui/configGeneral.qml:67
+msgid "Color:"
+msgstr "Color:"
+
+#: package/contents/ui/configGeneral.qml:120
+msgid "Size:"
+msgstr "Tamaño:"
+
+#: package/contents/ui/configGeneral.qml:123
+msgid ""
+"Drag the widget's corners on the desktop. If they don't show up, right-click "
+"the desktop and choose Enter Edit Mode."
+msgstr ""
+"Arrastra las esquinas del widget en el escritorio. Si no aparecen, haz clic "
+"derecho en el escritorio y elige Entrar al modo de edición."
+
+#: package/contents/ui/Credits.qml:59
+msgid "Hi, I'm Aleff!"
+msgstr "¡Hola, soy Aleff!"
+
+#: package/contents/ui/Credits.qml:65
+msgid ""
+"You probably found this while poking around. I'm a software engineer, "
+"architect and DevOps engineer. Thanks for using Marknote Widget, and don't "
+"forget to leave a star on the repo."
+msgstr ""
+"Seguramente encontraste esto curioseando. Soy ingeniero de software, "
+"arquitecto y DevOps. Gracias por usar Marknote Widget, y no olvides dejar "
+"una estrella en el repo."
+
+#: package/contents/ui/Credits.qml:77
+msgid "Star the repo"
+msgstr "Dejar una estrella"
+
+#: package/contents/ui/FreeEditor.qml:62
+msgid "Write here"
+msgstr "Escribe aquí"
+
+#: package/contents/ui/Header.qml:21
+msgid "Bold (Ctrl+B)"
+msgstr "Negrita (Ctrl+B)"
+
+#: package/contents/ui/Header.qml:22
+msgid "Italic (Ctrl+I)"
+msgstr "Cursiva (Ctrl+I)"
+
+#: package/contents/ui/Header.qml:23
+msgid "Task"
+msgstr "Tarea"
+
+#: package/contents/ui/Header.qml:24
+msgid "Bullet"
+msgstr "Viñeta"
+
+#: package/contents/ui/Header.qml:25
+msgid "Heading"
+msgstr "Título"
+
+#: package/contents/ui/Header.qml:26
+msgid "Text"
+msgstr "Texto"
+
+#: package/contents/ui/Header.qml:46 package/contents/ui/Header.qml:115
+msgid "Switch list"
+msgstr "Cambiar de lista"
+
+#: package/contents/ui/Header.qml:123
+msgid "New note name"
+msgstr "Nombre de la nueva nota"
+
+#: package/contents/ui/Header.qml:123
+msgid "New list name"
+msgstr "Nombre de la nueva lista"
+
+#: package/contents/ui/Header.qml:174 package/contents/ui/NotePicker.qml:205
+msgid "Open in Marknote"
+msgstr "Abrir en Marknote"
+
+#: package/contents/ui/main.qml:23
+msgid "Choose a list"
+msgstr "Elige una lista"
+
+#: package/contents/ui/main.qml:57
+msgid "%1 of %2 done"
+msgstr "%1 de %2 hechas"
+
+#: package/contents/ui/main.qml:148
+msgid "Couldn't read the note"
+msgstr "No se pudo leer la nota"
+
+#: package/contents/ui/main.qml:237
+msgid "The note changed outside the widget, so your last edit wasn't saved."
+msgstr ""
+"La nota cambió fuera del widget, así que tu último cambio no se guardó."
+
+#: package/contents/ui/main.qml:240
+msgid "Couldn't save the change"
+msgstr "No se pudo guardar el cambio"
+
+#: package/contents/ui/main.qml:267
+msgctxt "@title default notebook folder"
+msgid "Notes"
+msgstr "Notas"
+
+#: package/contents/ui/main.qml:274
+msgid "Couldn't create the list"
+msgstr "No se pudo crear la lista"
+
+#: package/contents/ui/main.qml:581
+msgid "No lists yet"
+msgstr "Aún no hay listas"
+
+#: package/contents/ui/main.qml:581
+msgid "Empty list"
+msgstr "Lista vacía"
+
+#: package/contents/ui/main.qml:581
+msgid "Note not found"
+msgstr "No encontré la nota"
+
+#: package/contents/ui/main.qml:582
+msgid "Create one from the menu above"
+msgstr "Crea una desde el menú de arriba"
+
+#: package/contents/ui/main.qml:582
+msgid "Type below to add a task"
+msgstr "Escribe abajo para añadir un pendiente"
+
+#: package/contents/ui/main.qml:616
+msgid "Add a task"
+msgstr "Añadir pendiente"
+
+#: package/contents/ui/NotePicker.qml:63
+msgctxt "@title notes outside any notebook"
+msgid "Other notes"
+msgstr "Otras notas"
+
+#: package/contents/ui/NotePicker.qml:161
+msgid "No matches"
+msgstr "Sin resultados"
+
+#: package/contents/ui/NotePicker.qml:172
+msgid "Free-form mode"
+msgstr "Modo libre"
+
+#: package/contents/ui/NotePicker.qml:185
+msgid "New list…"
+msgstr "Nueva lista…"
+
+#: package/contents/ui/NotePicker.qml:195
+msgid "New free-form note…"
+msgstr "Nueva nota libre…"

@@ -1,0 +1,221 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the plasma_applet_com.aleffeco.marknotewidget package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_com.aleffeco.marknotewidget\n"
+"Report-Msgid-Bugs-To: https://github.com/aleff-eco/marknote-widget/issues\n"
+"POT-Creation-Date: 2026-12-11 11:39-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: package/contents/config/config.qml:6
+msgid "General"
+msgstr ""
+
+#: package/contents/ui/Block.qml:167
+msgid "Remove"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:18
+msgid "System theme"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:19
+msgid "Yellow"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:20
+msgid "Green"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:21
+msgid "Blue"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:22
+msgid "Pink"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:23
+msgid "Lilac"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:24
+msgid "Graphite"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:29
+msgid "Choose your Marknote notes folder"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:36
+msgid "Notes folder:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:44
+msgid "Same as Marknote"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:50
+msgid "Choose…"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:58
+msgid "Leave it empty to use the folder configured in Marknote."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:67
+msgid "Color:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:120
+msgid "Size:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:123
+msgid ""
+"Drag the widget's corners on the desktop. If they don't show up, right-click "
+"the desktop and choose Enter Edit Mode."
+msgstr ""
+
+#: package/contents/ui/Credits.qml:59
+msgid "Hi, I'm Aleff!"
+msgstr ""
+
+#: package/contents/ui/Credits.qml:65
+msgid ""
+"You probably found this while poking around. I'm a software engineer, "
+"architect and DevOps engineer. Thanks for using Marknote Widget, and don't "
+"forget to leave a star on the repo."
+msgstr ""
+
+#: package/contents/ui/Credits.qml:77
+msgid "Star the repo"
+msgstr ""
+
+#: package/contents/ui/FreeEditor.qml:62
+msgid "Write here"
+msgstr ""
+
+#: package/contents/ui/Header.qml:21
+msgid "Bold (Ctrl+B)"
+msgstr ""
+
+#: package/contents/ui/Header.qml:22
+msgid "Italic (Ctrl+I)"
+msgstr ""
+
+#: package/contents/ui/Header.qml:23
+msgid "Task"
+msgstr ""
+
+#: package/contents/ui/Header.qml:24
+msgid "Bullet"
+msgstr ""
+
+#: package/contents/ui/Header.qml:25
+msgid "Heading"
+msgstr ""
+
+#: package/contents/ui/Header.qml:26
+msgid "Text"
+msgstr ""
+
+#: package/contents/ui/Header.qml:46 package/contents/ui/Header.qml:115
+msgid "Switch list"
+msgstr ""
+
+#: package/contents/ui/Header.qml:123
+msgid "New note name"
+msgstr ""
+
+#: package/contents/ui/Header.qml:123
+msgid "New list name"
+msgstr ""
+
+#: package/contents/ui/Header.qml:174 package/contents/ui/NotePicker.qml:205
+msgid "Open in Marknote"
+msgstr ""
+
+#: package/contents/ui/main.qml:23
+msgid "Choose a list"
+msgstr ""
+
+#: package/contents/ui/main.qml:57
+msgid "%1 of %2 done"
+msgstr ""
+
+#: package/contents/ui/main.qml:148
+msgid "Couldn't read the note"
+msgstr ""
+
+#: package/contents/ui/main.qml:237
+msgid "The note changed outside the widget, so your last edit wasn't saved."
+msgstr ""
+
+#: package/contents/ui/main.qml:240
+msgid "Couldn't save the change"
+msgstr ""
+
+#: package/contents/ui/main.qml:267
+msgctxt "@title default notebook folder"
+msgid "Notes"
+msgstr ""
+
+#: package/contents/ui/main.qml:274
+msgid "Couldn't create the list"
+msgstr ""
+
+#: package/contents/ui/main.qml:581
+msgid "No lists yet"
+msgstr ""
+
+#: package/contents/ui/main.qml:581
+msgid "Empty list"
+msgstr ""
+
+#: package/contents/ui/main.qml:581
+msgid "Note not found"
+msgstr ""
+
+#: package/contents/ui/main.qml:582
+msgid "Create one from the menu above"
+msgstr ""
+
+#: package/contents/ui/main.qml:582
+msgid "Type below to add a task"
+msgstr ""
+
+#: package/contents/ui/main.qml:616
+msgid "Add a task"
+msgstr ""
+
+#: package/contents/ui/NotePicker.qml:63
+msgctxt "@title notes outside any notebook"
+msgid "Other notes"
+msgstr ""
+
+#: package/contents/ui/NotePicker.qml:161
+msgid "No matches"
+msgstr ""
+
+#: package/contents/ui/NotePicker.qml:172
+msgid "Free-form mode"
+msgstr ""
+
+#: package/contents/ui/NotePicker.qml:185
+msgid "New list…"
+msgstr ""
+
+#: package/contents/ui/NotePicker.qml:195
+msgid "New free-form note…"
+msgstr ""
