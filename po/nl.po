@@ -1,0 +1,231 @@
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the plasma_applet_com.aleffeco.marknotewidget package.
+#
+# SPDX-FileCopyrightText: 2027 Heimen Stoffels <vistausss@fastmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_com.aleffeco.marknotewidget\n"
+"Report-Msgid-Bugs-To: https://github.com/aleff-eco/marknote-widget/issues\n"
+"POT-Creation-Date: 2026-12-11 11:39-0600\n"
+"PO-Revision-Date: 2027-01-01 11:34+0100\n"
+"Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: package/contents/config/config.qml:6
+msgid "General"
+msgstr "Algemeen"
+
+#: package/contents/ui/Block.qml:167
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: package/contents/ui/configGeneral.qml:18
+msgid "System theme"
+msgstr "Systeemthema gebruiken"
+
+#: package/contents/ui/configGeneral.qml:19
+msgid "Yellow"
+msgstr "Geel"
+
+#: package/contents/ui/configGeneral.qml:20
+msgid "Green"
+msgstr "Groen"
+
+#: package/contents/ui/configGeneral.qml:21
+msgid "Blue"
+msgstr "Blauw"
+
+#: package/contents/ui/configGeneral.qml:22
+msgid "Pink"
+msgstr "Roze"
+
+#: package/contents/ui/configGeneral.qml:23
+msgid "Lilac"
+msgstr "Lila"
+
+#: package/contents/ui/configGeneral.qml:24
+msgid "Graphite"
+msgstr "Grafiet"
+
+#: package/contents/ui/configGeneral.qml:29
+msgid "Choose your Marknote notes folder"
+msgstr "Kies je Marknote-notitiemap"
+
+#: package/contents/ui/configGeneral.qml:36
+msgid "Notes folder:"
+msgstr "Notitiemap:"
+
+#: package/contents/ui/configGeneral.qml:44
+msgid "Same as Marknote"
+msgstr "Dezelfde als die van Marknote"
+
+#: package/contents/ui/configGeneral.qml:50
+msgid "Choose…"
+msgstr "Kiezen…"
+
+#: package/contents/ui/configGeneral.qml:58
+msgid "Leave it empty to use the folder configured in Marknote."
+msgstr "Laat leeg om de in Marknote ingestelde map te gebruiken."
+
+#: package/contents/ui/configGeneral.qml:67
+msgid "Color:"
+msgstr "Kleur:"
+
+#: package/contents/ui/configGeneral.qml:120
+msgid "Size:"
+msgstr "Grootte:"
+
+#: package/contents/ui/configGeneral.qml:123
+msgid ""
+"Drag the widget's corners on the desktop. If they don't show up, right-click "
+"the desktop and choose Enter Edit Mode."
+msgstr ""
+"Versleep de widget vanaf de hoeken. Als de hoeken niet getoond worden, klik da"
+"n met de "
+"rechtermuisknop op het bureaublad en kies voor ‘Bewerkingsmodus ingaan’."
+
+#: package/contents/ui/Credits.qml:59
+msgid "Hi, I'm Aleff!"
+msgstr "Hoi, ik ben Aleff!"
+
+#: package/contents/ui/Credits.qml:65
+msgid ""
+"You probably found this while poking around. I'm a software engineer, "
+"architect and DevOps engineer. Thanks for using Marknote Widget, and don't "
+"forget to leave a star on the repo."
+msgstr ""
+"Je hebt deze widget waarschijnlijk bij toeval ontdekt. Ik ben een softwareontw"
+"ikkelaar, "
+"-architect en DevOps-ingenieur. Wat fijn dat je deze widget gebruikt! Vergeet "
+"geen "
+"ster achter te laten op GitHub."
+
+#: package/contents/ui/Credits.qml:77
+msgid "Star the repo"
+msgstr "Repo van ster voorzien"
+
+#: package/contents/ui/FreeEditor.qml:62
+msgid "Write here"
+msgstr "Typ een tekst"
+
+#: package/contents/ui/Header.qml:21
+msgid "Bold (Ctrl+B)"
+msgstr "Vetgedrukt (Ctrl+B)"
+
+#: package/contents/ui/Header.qml:22
+msgid "Italic (Ctrl+I)"
+msgstr "Cursief (Ctrl+I)"
+
+#: package/contents/ui/Header.qml:23
+msgid "Task"
+msgstr "Taak"
+
+#: package/contents/ui/Header.qml:24
+msgid "Bullet"
+msgstr "Opsomming"
+
+#: package/contents/ui/Header.qml:25
+msgid "Heading"
+msgstr "Kop"
+
+#: package/contents/ui/Header.qml:26
+msgid "Text"
+msgstr "Tekst"
+
+#: package/contents/ui/Header.qml:46 package/contents/ui/Header.qml:115
+msgid "Switch list"
+msgstr "Andere lijst kiezen"
+
+#: package/contents/ui/Header.qml:123
+msgid "New note name"
+msgstr "Naam van nieuwe notitie"
+
+#: package/contents/ui/Header.qml:123
+msgid "New list name"
+msgstr "Naam van nieuwe lijst"
+
+#: package/contents/ui/Header.qml:174 package/contents/ui/NotePicker.qml:205
+msgid "Open in Marknote"
+msgstr "Openen in Marknote"
+
+#: package/contents/ui/main.qml:23
+msgid "Choose a list"
+msgstr "Kies een lijst"
+
+#: package/contents/ui/main.qml:57
+msgid "%1 of %2 done"
+msgstr "%1 van %2 afgerond"
+
+#: package/contents/ui/main.qml:148
+msgid "Couldn't read the note"
+msgstr "De notitie kan niet worden ingelezen"
+
+#: package/contents/ui/main.qml:237
+msgid "The note changed outside the widget, so your last edit wasn't saved."
+msgstr ""
+"Je bewerking is niet opgeslagen, omdat de notitie buiten de widget om is gewij"
+"zigd."
+
+#: package/contents/ui/main.qml:240
+msgid "Couldn't save the change"
+msgstr "Opslaan mislukt"
+
+#: package/contents/ui/main.qml:267
+msgctxt "@title default notebook folder"
+msgid "Notes"
+msgstr "Notities"
+
+#: package/contents/ui/main.qml:274
+msgid "Couldn't create the list"
+msgstr "De lijst kan niet worden aangemaakt"
+
+#: package/contents/ui/main.qml:581
+msgid "No lists yet"
+msgstr "Er zijn nog geen lijsten"
+
+#: package/contents/ui/main.qml:581
+msgid "Empty list"
+msgstr "Blanco lijst"
+
+#: package/contents/ui/main.qml:581
+msgid "Note not found"
+msgstr "Notitie niet aangetroffen"
+
+#: package/contents/ui/main.qml:582
+msgid "Create one from the menu above"
+msgstr "Maak een notitie via het menu hierboven"
+
+#: package/contents/ui/main.qml:582
+msgid "Type below to add a task"
+msgstr "Typ hieronder om een taak toe te voegen"
+
+#: package/contents/ui/main.qml:616
+msgid "Add a task"
+msgstr "Taak toevoegen"
+
+#: package/contents/ui/NotePicker.qml:63
+msgctxt "@title notes outside any notebook"
+msgid "Other notes"
+msgstr "Overige notities"
+
+#: package/contents/ui/NotePicker.qml:161
+msgid "No matches"
+msgstr "Er zijn geen overeenkomsten"
+
+#: package/contents/ui/NotePicker.qml:172
+msgid "Free-form mode"
+msgstr "Vrije modus"
+
+#: package/contents/ui/NotePicker.qml:185
+msgid "New list…"
+msgstr "Nieuwe lijst…"
+
+#: package/contents/ui/NotePicker.qml:195
+msgid "New free-form note…"
+msgstr "Nieuwe notitie in vrije modus…"
